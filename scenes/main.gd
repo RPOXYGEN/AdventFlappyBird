@@ -41,6 +41,7 @@ func _input(event):
 				else:
 					if $Bird.flying:
 						$Bird.flap()
+						check_top()
 		if event is InputEventKey:
 			if event.keycode == KEY_SPACE and event.pressed and not event.echo:
 				if game_running == false:
