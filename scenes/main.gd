@@ -40,6 +40,7 @@ func _input(event):
 					start_game()
 				else:
 					if $Bird.flying:
+						$flap.play()
 						$Bird.flap()
 						check_top()
 		if event is InputEventKey:
@@ -50,6 +51,7 @@ func _input(event):
 					if $Bird.flying:
 						$Bird.flap()
 						check_top()
+						$flap.play()
 			
 
 
@@ -58,6 +60,10 @@ func start_game():
 	$Bird.flying = true
 	$Bird.flap()
 	$PipeTimer.start()
+	$BackgroundSong.play()
+	$HittingPipeSound.stop()
+	$Fall.stop()
+	$flap.play()
 	
 func _process(delta):
 	if game_running:
@@ -98,14 +104,19 @@ func stop_game():
 	$GameOver.show()
 	game_running = false
 	game_over = true
+	$BackgroundSong.stop()
+	
 func bird_hit():
 	$Bird.falling = true
 	stop_game()
+	$HittingPipeSound.play()
 
 
 func _on_ground_hit() -> void:
 	$Bird.falling = false
 	stop_game()
+	$Fall.play()
+	
 
 func _on_game_over_restart() -> void:
 	new_game()

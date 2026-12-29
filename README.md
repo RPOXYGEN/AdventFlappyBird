@@ -1,105 +1,60 @@
-# 🎄 Advent Flappy Bird 🐦
+# Advent Flappy Bird 🎄
 
-A Christmas-themed Flappy Bird-inspired arcade game made with **Godot 4**.
+A Flappy Bird game with a Christmas theme, made with Godot 4.
 
-Fly through festive obstacles, avoid the pipes, and try to achieve the highest score!
+## Play
 
-## 🎮 Play the Game
+https://rpoxygen.itch.io/advent-flappy-bird
 
-**[Play Advent Flappy Bird on itch.io](https://rpoxygen.itch.io/advent-flappy-bird)**
+## Controls
 
-You can play directly in your browser without downloading anything.
+- SPACE - Make the bird fly
+- Left Mouse Button - Make the bird fly
 
-## 🕹️ How to Play
+## About the game
 
-The goal is simple: keep your bird in the air and avoid hitting the pipes or the ground.
+The goal is to fly through the pipes without hitting anything. Try to get as many points as possible!
 
-### Controls
+I made my own bird and Christmas-themed visuals for the game.
 
-| Input | Action |
-|---|---|
-| SPACE | Flap / Fly |
-| Left Mouse Button | Flap / Fly |
+I also added background music. It's actually my favourite addition because I think it fits the game really well.
 
-Press SPACE or click the left mouse button to start playing.
+There are also sound effects for the bird's wings. The music stops when the game ends and plays again when a new game starts.
 
-## 🎅 Game Features
+## If Opening index.html Doesn't Work
 
-- 🎄 Custom Christmas-themed game design.
-- 🐦 Specially designed festive bird character.
-- 🎁 Custom Christmas-themed pipe and obstacle designs.
-- 🎮 Simple and responsive controls.
-- 🔄 Endless gameplay.
-- 🏆 Score-based challenge.
-- 🌐 Playable directly in a web browser.
-
-## 💻 Download and Run
-
-You can also download the game files and play locally.
-
-1. Download the game ZIP file.
-2. Extract the ZIP archive.
-3. Open the extracted `AdventFlappyBird` folder.
-
-### ⚠️ If Opening index.html Doesn't Work
-
-Some browsers may block the game from loading when you open `index.html` directly. If you see a **"Failed to fetch"** error or a black screen, try running the game through a local web server.
+Some browsers may block the game from loading when you open index.html directly. If you see a **"Failed to fetch"** error or a black screen, try running the game through a local web server.
 
 **On Windows:**
 
-1. Open the folder containing `index.html`.
+1. Open the folder containing index.html.
 2. Click the folder's address bar.
-3. Type `cmd` and press Enter.
+3. Type cmd and press Enter.
 4. In the command prompt, enter:
 
-   ```bash
    python -m http.server 8000
-   ```
 
 5. Keep the command prompt open.
 6. Open your browser and visit:
 
    **http://localhost:8000**
 
-7. Click `index.html` in the file list.
+   
+## Features
 
-The game should now load correctly!
+- Christmas-themed graphics
+- Custom bird design
+- Background music
+- Wing flap sound effect
+- Score system
+- Endless gameplay
 
-**Important:** Keep all exported game files together in the same folder.
+## Made with
 
-If Python is not installed or this method doesn't work, you can always play the game online through itch.io:
+- Godot 4
+- GDScript
 
-**[Play Advent Flappy Bird](https://rpoxygen.itch.io/advent-flappy-bird)**
+## Links
 
-## 🛠️ Built With
-
-- **Godot Engine 4**
-- **GDScript**
-- HTML5 / WebAssembly export
-- GitHub for version control
-- itch.io for publishing
-
-## 📚 What I Learned
-
-While making this project, I learned many new things about game development and Godot, including:
-
-- How to use signals.
-- How to animate sprites.
-- How to create and use buttons.
-- How to handle collisions.
-- How to work with physics and gravity.
-- How to use GDScript to create game mechanics.
-- How to export a Godot project for the web.
-- How to publish a game on itch.io.
-- How to manage a project using GitHub.
-
-This project helped me understand the game development process better and gave me the opportunity to solve real problems while building a playable game.
-
-## 🔗 Links
-
-- **Play the game:** https://rpoxygen.itch.io/advent-flappy-bird
-- **Source code:** https://github.com/RPOXYGEN/AdventFlappyBird
-
----
-
-Made with ❤️ and Godot.
+- Game: https://rpoxygen.itch.io/advent-flappy-bird
+- Source code: https://github.com/RPOXYGEN/AdventFlappyBird
